@@ -1,0 +1,3 @@
+2.47582027675262 < sharp normalized radius < 2.47582027675264
+Collinear residual 1-norm is below 1e-21 (exact rational check).
+Verified strict subset-sum bounds on 4826 subsets from 19 noncollinear boxes.
