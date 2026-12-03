@@ -1,0 +1,7 @@
+RR: 4 reduced roots, official input boxes [18, 19]
+XXR: 1 reduced roots, official input boxes [2]
+XXXY: 1 reduced roots, official input boxes [11]
+XXYY: 1 reduced roots, official input boxes [19]
+XYR: 5 reduced roots, official input boxes [4, 18, 20]
+Collinear class -> box 1; regular heptagon with centre -> box 14.
+Full-dimensional certified boxes representing the 8 classes: [1, 2, 4, 11, 14, 18, 19, 20]
